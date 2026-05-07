@@ -24,11 +24,11 @@ I'm a passionate **FullStack Developer**, UI/UX designer, and founder working on
 
 ### 📫 How to Reach Me<br/>
 
-- 📧 Email: [jodicksonjoshua@gmail.com]<br/>
+- 📧 Email: jodicksonjoshua@gmail.com<br/>
 - 📱 Phone: [+234(0)9130993464]<br/>
 - 🧑‍💻 Portfolio: [joshdickson10.vercel.app](https://joshdickson10.vercel.app)<br/>
 - 🐦 Twitter: [@dickson1](https://x.com/dickson53194258?s=21)<br/>
-- 💼 LinkedIn: [linkedin.com/in/dickson_joshua](https://www.linkedin.com/in/joshua-dickson-baa34a324)<br/>
+- 💼 LinkedIn: [linkedin.com/in/joshuadickson-ugo](https://www.linkedin.com/in/joshuadickson-ugo)<br/>
 - 💻 GitHub: [github.com/JoshDickson1](https://github.com/JoshDickson1)<br/>
 
 ---<br/>
